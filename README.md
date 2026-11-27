@@ -11,3 +11,9 @@ conflict resolution.
 ## Test
 
     python -m unittest -v
+
+## Git workflow used here
+
+`feature/zero-check` and `feature/rounding` changed the same lines of
+`divide()`. The first merged cleanly into `main`. The second conflicted and was
+resolved by hand. On GitHub these branches carry the `q1/` prefix.
