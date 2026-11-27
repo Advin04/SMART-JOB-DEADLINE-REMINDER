@@ -15,7 +15,8 @@ def multiply(a, b):
 
 
 def divide(a, b):
-    return a / b
+    """Return a divided by b, rounded to 4 decimal places."""
+    return round(a / b, 4)
 
 
 OPERATIONS = {"+": add, "-": subtract, "*": multiply, "/": divide}
