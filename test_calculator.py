@@ -16,6 +16,13 @@ class CalculatorTests(unittest.TestCase):
     def test_divide(self):
         self.assertEqual(calculate(10, "/", 4), 2.5)
 
+    def test_divide_rounds_to_four_places(self):
+        self.assertEqual(calculate(1, "/", 3), 0.3333)
+
+    def test_divide_by_zero(self):
+        with self.assertRaises(ValueError):
+            calculate(1, "/", 0)
+
     def test_unknown_operator(self):
         with self.assertRaises(ValueError):
             calculate(1, "%", 2)
